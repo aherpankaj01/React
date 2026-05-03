@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "userName": "pankaj",
+      "userPassword": "1234",
+      "id": "iTGo_WsWcU8"
+    },
+    {
+      "userName": "ajay",
+      "userPassword": "1234",
+      "id": "1a2wv4jGpAk"
+    },
+    {
+      "userName": "raj",
+      "userPassword": "897654",
+      "id": "RkM0KLFDQBI"
+    },
+    {
+      "userName": "raj kapoor",
+      "userPassword": "pankaj",
+      "id": "tF4oNMMJUkM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,256 @@
+React js 
+
+
+- It is developed by Jordan walkd in 2011 when he is working in facebook
+- in 2012 Instagram is made by using react 
+- in 2013 then made react as open source
+
+
+- React is a java script library which is used to develop single page application
+- it follows compone3nt based architecture 
+- react is a declarative and it uses virtual DOM
+
+
+
+
+
+@@@ single page application
+- it loads only one html page once and then content updates dynamically without reloading.
+- eg Instagram , facebook etc
+
+
+@@@ multi page application
+- it loads new page from server at every time when you click on something on UI.
+eg. amazon Wikipedia etc
+
+
+
+
+@@@ install react (ways)
+1 using vite 
+
+step 1. npmm create vite@latest
+step 2. project name
+3. package name
+4. choose library / framework
+5. choose a language 
+6. install npm and run the serveer
+
+
+
+
+2. using npx
+- npx create-react-app (project_name)
+- npm install
+- cd project name
+- npm run dev
+
+
+
+@@@npm
+- it is used to install the packages from node jsand manage the dependencies and used to run the scripts after installing 
+
+
+@@@npx
+- it is used to manage the dependencies and learned the scripts without installing globally 
+
+
+
+
+@@@ react project folder
+1. node modules
+public
+src
+.gitignore
+eslint.config.js
+index.html
+package lock json
+package json
+readme 
+vite.config.js
+
+
+@@@1. node modules
+- it contains all the install packages and dependencies form the node
+
+@@@ public
+- it contains static files
+
+@@@src
+- in this we create our project and will write components inside the src.
+
+
+@@@assets 
+it is usede to store the icons  and images related to the projects
+
+@@@gitignore
+- this file is used to mentions the files that should not send to git
+
+@@@ eslint.config.js
+- used to set the rules for the react
+
+@@@index.html
+- 
+
+
+@@@package -lock.json
+-used to control the version of the install packages 
+
+@@@package.json
+-  it is used to store the meta info about the packages and dependencies
+
+@@@readme
+- it used for documentation purpose
+
+
+
+
+@@@virtual DOM :-
+- is a light weight copy of real DOM
+- which react stores in a memory so that instead of updating the real dom directly the changes will update on virtual dom.
+
+
+@@@reconcillation :-
+- react maintain two virtual dom one is old virtual dom and another one is new virtual dom
+- the process of updating the old virtual dom with new virtual dom is reconciliation.
+
+
+@@@ defying algo
+- occurs in the process of reconciliation where it will checks the difference between the old virtual dom and new virtual dom.
+- 
+
+
+@@@ react dom 
+- is a package in the react 
+- with the help of react-dom the virtual dom will connect to the real dom
+- it contains the method called create root which is used to connect the index.html 
+
+
+@@@flow
+
+- when react server runs o the browser first it will create the virtual dom in memory & real dom on the ui.
+- when we update any changes or code defying algo occurs after finding the changes reconciliation will occurs  
+- after that with the help of react dom only that changes will render on the ui not the entire page.
+
+
+@@@jsx(java scritp xml)
+- it is  a syntax which allows to write html inside the js
+- it looks like html but it will follows strict rules 
+rules
+:- every elements should be wrapped inside one paraent element 
+:- instead of class we will use classname
+:- it will follow camel case
+:- if we want to use the js values we will use curly brased means JSE
+
+
+@@@components 
+- building blocks of code which we can reuse like home componect footer component etc
+
+types of components 
+1. function component 
+- creating a  component by using js function is know as 
+- it is stateless component 
+- to achieve the states and other life cycle methods in function we use hooks concepts 
+
+
+2.useState:-
+- usestate is a hook which is used in function component  to store the data.
+- it return array of 2 values
+- first on eis inital value and second on eis update function
+
+eg
+let [count , setCount]= useState("");
+- when state gets updated comnponet will rerender on Ui.
+- state are mutable
+
+
+
+@@@ props 
+- means properties which is used to pass from parent component to child component
+- props is a object
+
+eg.
+parent component
+
+import React, { useState } from 'react'
+import Child from './Child'
+
+const Parent = () => {
+
+    const [data, setData]= useState(["html","css","javascript"])
+    const [mobile,setMobile]=useState({
+      brand:"apple",
+      ram:"8 gb",
+      launch:2025
+    })
+
+  return (
+   <>
+   <h1>
+    parent
+   </h1>
+   {/* <Child  skills= {data}/> */}
+   {/* <Child product={{mobile, data}} /> */}
+   <Child product={{mobile,data}}>
+    <h1>Hello child</h1>
+   </Child>
+   </>
+  )
+}
+
+export default Parent
+
+
+
+child compojnet
+import React from 'react'
+
+const Child = (props) => {
+
+    console.log(props.product.mobile)
+  return (
+    <div>
+      <h3>child</h3>
+      {props.children}
+      
+      
+      {
+        props.product.data.map((ele,inddex) => {
+          return(
+            <li key={inddex}> {ele}</li>
+          )
+        })
+
+        
+      }
+
+
+    {
+      <>
+      <li>{props.product.mobile.brand}</li>
+      <li>{props.product.mobile.ram}</li>
+      <li>{props.product.mobile.launch}</li>
+
+
+      
+      </>
+    }  
+       
+    
+      
+    </div>
+  )
+}
+
+export default Child
+
+- props are immutable
+- props are present in both function based and class based
+
+@@@ props drilling
+- is a way to send props from parent to multiple child
+- in react is not supported to it.
+- to avoid props drilling we use concept like HOC, context api, redux/redux toolkit
+
+
+parent(child1 is present) ------> child1(child2 is present) ------->child2(child3 is present) ------>  child3 

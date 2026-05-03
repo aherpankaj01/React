@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "pankaj",
+      "marks": 45
+    },
+    {
+      "id": "2",
+      "name": "Raj",
+      "marks": 45
+    },
+    {
+      "id": "3",
+      "name": "Vijay",
+      "marks": 45
+    },
+    {
+      "id": "4",
+      "name": "Sagar",
+      "marks": 45
+    },
+    {
+      "id": "5",
+      "name": "Divya",
+      "marks": 45
+    },
+    {
+      "name": "pankaj",
+      "mobile": "9175872906",
+      "id": "msYSV7hAnnw"
+    },
+    {
+      "name": "pankaj",
+      "mobile": "91758726",
+      "id": "Iopp-I5ah3s"
+    },
+    {
+      "name": "pankaj",
+      "mobile": "456987",
+      "email": "aherpankaj",
+      "id": "82K-LBkRLJQ"
+    },
+    {
+      "name": "",
+      "mobile": "",
+      "email": "",
+      "id": "_eJqZExbccg"
+    }
+  ],
+  "Student": [
+    {
+      "id": "1",
+      "name": "pankaj"
+    },
+    {
+      "id": "2",
+      "name": "Raj"
+    },
+    {
+      "id": "3",
+      "name": "Vijay"
+    },
+    {
+      "id": "4",
+      "name": "Sagar"
+    },
+    {
+      "id": "5",
+      "name": "Divya"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

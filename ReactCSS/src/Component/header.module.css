@@ -1,0 +1,38 @@
+.myntraheader {
+    height: 80px;
+    width: 100%;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo_pages {
+    height: 50px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    vertical-align: middle;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(59, 56, 56);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+img {
+    height: 70px;
+    width: 150px;
+
+
+}
+
+#searchBar {
+    height: 40px;
+    padding:10px;
+    font-size: 16px;
+    border-radius: 6px;
+
+}

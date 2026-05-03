@@ -1,0 +1,10 @@
+{
+  "Users": [
+    {
+      "userName": "pankaj",
+      "userMobile": "123",
+      "id": "AEVwoQGsUeQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
